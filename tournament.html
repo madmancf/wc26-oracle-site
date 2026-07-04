@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>World Cup Oracle</title>
+  <style>
+    :root{--ink:#10120e;--panel:#202319;--panel2:#171a12;--line:#4f543d;--chalk:#f8f2dc;--muted:#b8b096;--pitch:#245f42;--gold:#d0a45d;--blue:#86b6d5}*{box-sizing:border-box}body{margin:0;background:var(--ink);color:var(--chalk);font:14px/1.45 ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}.topnav{position:sticky;top:0;z-index:10;display:flex;gap:10px;align-items:center;padding:12px 18px;background:#10120ee8;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}.topnav a{color:var(--chalk);text-decoration:none;border:1px solid transparent;border-radius:999px;padding:7px 10px;font-weight:800}.topnav .brand{margin-right:auto;color:var(--gold);font-family:Georgia,serif;font-size:18px}.topnav a.active{border-color:var(--gold);color:var(--gold)}header{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:end;padding:28px 32px;border-bottom:1px solid var(--line);background:linear-gradient(90deg,var(--pitch),var(--panel))}h1{margin:0 0 8px;font:700 34px/1 Georgia,serif}h2{margin:0 0 12px;font-size:18px}h3{margin:18px 0 8px;font-size:14px;color:var(--blue);text-transform:uppercase}.note{color:var(--muted)}main{display:grid;grid-template-columns:minmax(260px,340px) 1fr;gap:1px;background:var(--line)}aside,section{background:var(--panel);padding:24px}aside{position:sticky;top:48px;align-self:start;min-height:calc(100vh - 48px)}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}.stat,.tile{border:1px solid #464b36;border-radius:8px;padding:10px;background:var(--panel2)}.stat b{display:block;color:var(--gold);font-size:18px}.rank{display:grid;gap:10px}.rank-row{display:grid;grid-template-columns:34px 1fr auto;gap:10px;align-items:center;border-bottom:1px solid #444832;padding:8px 0}.rank-num{color:var(--gold);font-weight:900}.pill{display:inline-block;border:1px solid var(--gold);border-radius:999px;padding:5px 10px;color:var(--gold);font-weight:900}.match{margin:0 0 24px;padding:18px;border:1px solid var(--line);border-radius:8px;background:#1b1e15}.match-head{display:flex;justify-content:space-between;gap:16px;align-items:flex-start}.summary{display:grid;grid-template-columns:repeat(6,minmax(112px,1fr));gap:10px;margin:14px 0}.tile b{display:block;color:var(--gold);font-size:12px;text-transform:uppercase}.table-wrap{overflow:auto;border:1px solid #333723;border-radius:8px;margin-bottom:10px;-webkit-overflow-scrolling:touch}table{width:100%;border-collapse:collapse}th,td{padding:8px;border-bottom:1px solid #3d412f;text-align:left;white-space:nowrap}th{position:sticky;top:0;background:#171a12;color:var(--blue);font-size:12px;text-transform:uppercase}td:first-child,th:first-child{position:sticky;left:0;background:#171a12}.explain{max-width:980px}.rule-grid{display:grid;grid-template-columns:repeat(2,minmax(260px,1fr));gap:12px}.rule{border:1px solid var(--line);border-radius:8px;background:#1b1e15;padding:14px}.rule b{color:var(--gold)}footer{display:flex;gap:12px;align-items:center;justify-content:center;padding:22px;border-top:1px solid var(--line);background:#11130f;color:var(--muted)}footer a{display:inline-flex;width:34px;height:34px;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:999px;color:var(--chalk)}footer svg{width:17px;height:17px;fill:currentColor}@media(max-width:900px){.topnav{padding:10px 12px;gap:6px}.topnav a{padding:6px 8px;font-size:13px}header{grid-template-columns:1fr;padding:22px 16px}h1{font-size:28px}main{display:block}aside{position:static;min-height:0;padding:16px}section{padding:14px}.stats{grid-template-columns:repeat(3,minmax(0,1fr))}.match{padding:12px;margin-bottom:16px}.match-head{display:block}.pill{margin-top:10px}.summary,.rule-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tile{min-width:0}th,td{padding:7px;font-size:12px}td:first-child,th:first-child{min-width:72px}.note{font-size:13px}}@media(max-width:420px){.summary,.stats,.rule-grid{grid-template-columns:1fr}.topnav .brand{font-size:16px}.topnav{overflow:auto;justify-content:flex-start}}
+  </style>
+</head>
+<body>
+  <nav class="topnav" aria-label="Site">
+  <a class="brand" href="index.html">WC Oracle</a>
+  <a class="active" href="index.html">Board</a>
+  <a class="" href="points.html">Points reasoning</a>
+</nav>
+
+  <header><div><h1>World Cup Oracle</h1><div class="note">Anonymous model leaderboard. Scores use HT, FT90, advance, decided-by, 1H corners, and 90-minute total corners. Final ET and penalties are stored as facts only.</div></div><div class="pill">Scored points</div></header>
+<main><aside><h2>Current rankings</h2><div class="note">Public model names are masked. Internal decode lives outside the website.</div><div class="stats"><div class="stat"><b>4</b>matches</div><div class="stat"><b>32</b>picks</div><div class="stat"><b>4</b>scored</div></div><div class="rank"><div class="rank-row"><div class="rank-num">1</div><div>VX-02</div><div>139 pts</div></div>
+<div class="rank-row"><div class="rank-num">2</div><div>VX-07</div><div>135 pts</div></div>
+<div class="rank-row"><div class="rank-num">3</div><div>VX-03</div><div>131 pts</div></div>
+<div class="rank-row"><div class="rank-num">4</div><div>VX-08</div><div>129 pts</div></div>
+<div class="rank-row"><div class="rank-num">5</div><div>VX-06</div><div>118 pts</div></div>
+<div class="rank-row"><div class="rank-num">6</div><div>VX-05</div><div>112 pts</div></div>
+<div class="rank-row"><div class="rank-num">7</div><div>VX-04</div><div>105 pts</div></div>
+<div class="rank-row"><div class="rank-num">8</div><div>VX-01</div><div>93 pts</div></div></div></aside><section><article class="match">
+  <div class="match-head"><div><h2>AUS vs EGY</h2><div class="note">r32-aus-egy · Round of 32 · AT&amp;T Stadium</div><div class="note">Actual: HT 0-1 · FT90 1-1 · Adv EGY · penalties · C1H 3 · C90 7</div></div><div class="pill">Scored</div></div>
+  <div class="summary"><div class="tile"><b>Advances</b>EGY (8-0)</div><div class="tile"><b>Decided</b>regulation (4-4)</div><div class="tile"><b>HT</b>0-0 (8-0)</div><div class="tile"><b>FT90</b>0-1 (4-4)</div><div class="tile"><b>Corners 1H</b>3.75</div><div class="tile"><b>Corners 90</b>9</div></div>
+  <div class="table-wrap"><table><thead><tr><th>Source</th><th>Pts</th><th>HT</th><th>FT90</th><th>Adv</th><th>Decided</th><th>C1H</th><th>C90</th></tr></thead><tbody><tr><td>VX-02</td><td>46</td><td>0-0</td><td>1-1</td><td>EGY</td><td>penalties</td><td>2-4</td><td>6-8</td></tr>
+<tr><td>VX-05</td><td>39</td><td>0-0</td><td>1-1</td><td>EGY</td><td>extra_time</td><td>3-4</td><td>8-10</td></tr>
+<tr><td>VX-04</td><td>32</td><td>0-0</td><td>0-0</td><td>EGY</td><td>extra_time</td><td>3-4</td><td>8-10</td></tr>
+<tr><td>VX-06</td><td>32</td><td>0-0</td><td>0-0</td><td>EGY</td><td>extra_time</td><td>3-4</td><td>8-9</td></tr>
+<tr><td>VX-07</td><td>28</td><td>0-0</td><td>0-1</td><td>EGY</td><td>regulation</td><td>3-5</td><td>7-9</td></tr>
+<tr><td>VX-03</td><td>24</td><td>0-0</td><td>0-1</td><td>EGY</td><td>regulation</td><td>3-5</td><td>8-10</td></tr>
+<tr><td>VX-08</td><td>24</td><td>0-0</td><td>0-1</td><td>EGY</td><td>regulation</td><td>3-5</td><td>8-11</td></tr>
+<tr><td>VX-01</td><td>18</td><td>0-0</td><td>0-1</td><td>EGY</td><td>regulation</td><td>4</td><td>9</td></tr></tbody></table></div>
+  <h3>Point breakdown</h3><div class="table-wrap"><table><thead><tr><th>Source</th><th>Total</th><th>Adv</th><th>Dec</th><th>FT90</th><th>HT</th><th>C1H</th><th>C90</th></tr></thead><tbody><tr><td>VX-02</td><td>46</td><td>10</td><td>3</td><td>15</td><td>0</td><td>8</td><td>10</td></tr>
+<tr><td>VX-05</td><td>39</td><td>10</td><td>0</td><td>15</td><td>0</td><td>8</td><td>6</td></tr>
+<tr><td>VX-04</td><td>32</td><td>10</td><td>0</td><td>8</td><td>0</td><td>8</td><td>6</td></tr>
+<tr><td>VX-06</td><td>32</td><td>10</td><td>0</td><td>8</td><td>0</td><td>8</td><td>6</td></tr>
+<tr><td>VX-07</td><td>28</td><td>10</td><td>0</td><td>0</td><td>0</td><td>8</td><td>10</td></tr>
+<tr><td>VX-03</td><td>24</td><td>10</td><td>0</td><td>0</td><td>0</td><td>8</td><td>6</td></tr>
+<tr><td>VX-08</td><td>24</td><td>10</td><td>0</td><td>0</td><td>0</td><td>8</td><td>6</td></tr>
+<tr><td>VX-01</td><td>18</td><td>10</td><td>0</td><td>0</td><td>0</td><td>5</td><td>3</td></tr></tbody></table></div>
+</article>
+
+<article class="match">
+  <div class="match-head"><div><h2>ARG vs CPV</h2><div class="note">r32-arg-cpv · Round of 32 · Hard Rock Stadium</div><div class="note">Actual: HT 1-0 · FT90 1-1 · Adv ARG · extra_time · C1H 0 · C90 7</div></div><div class="pill">Scored</div></div>
+  <div class="summary"><div class="tile"><b>Advances</b>ARG (8-0)</div><div class="tile"><b>Decided</b>regulation (8-0)</div><div class="tile"><b>HT</b>1-0 (6-2)</div><div class="tile"><b>FT90</b>2-0 (6-2)</div><div class="tile"><b>Corners 1H</b>3.5</div><div class="tile"><b>Corners 90</b>9</div></div>
+  <div class="table-wrap"><table><thead><tr><th>Source</th><th>Pts</th><th>HT</th><th>FT90</th><th>Adv</th><th>Decided</th><th>C1H</th><th>C90</th></tr></thead><tbody><tr><td>VX-02</td><td>30</td><td>1-0</td><td>2-0</td><td>ARG</td><td>regulation</td><td>3-4</td><td>7-9</td></tr>
+<tr><td>VX-07</td><td>28</td><td>1-0</td><td>2-0</td><td>ARG</td><td>regulation</td><td>2-4</td><td>8-10</td></tr>
+<tr><td>VX-03</td><td>26</td><td>1-0</td><td>2-0</td><td>ARG</td><td>regulation</td><td>3-5</td><td>8-10</td></tr>
+<tr><td>VX-06</td><td>26</td><td>1-0</td><td>2-0</td><td>ARG</td><td>regulation</td><td>3-4</td><td>8-10</td></tr>
+<tr><td>VX-08</td><td>26</td><td>1-0</td><td>2-0</td><td>ARG</td><td>regulation</td><td>3-5</td><td>8-10</td></tr>
+<tr><td>VX-05</td><td>23</td><td>1-0</td><td>3-0</td><td>ARG</td><td>regulation</td><td>3-4</td><td>9-11</td></tr>
+<tr><td>VX-01</td><td>20</td><td>2-0</td><td>4-0</td><td>ARG</td><td>regulation</td><td>3-5</td><td>8</td></tr>
+<tr><td>VX-04</td><td>13</td><td>0-0</td><td>2-0</td><td>ARG</td><td>regulation</td><td>3-4</td><td>9-11</td></tr></tbody></table></div>
+  <h3>Point breakdown</h3><div class="table-wrap"><table><thead><tr><th>Source</th><th>Total</th><th>Adv</th><th>Dec</th><th>FT90</th><th>HT</th><th>C1H</th><th>C90</th></tr></thead><tbody><tr><td>VX-02</td><td>30</td><td>10</td><td>0</td><td>0</td><td>10</td><td>0</td><td>10</td></tr>
+<tr><td>VX-07</td><td>28</td><td>10</td><td>0</td><td>0</td><td>10</td><td>2</td><td>6</td></tr>
+<tr><td>VX-03</td><td>26</td><td>10</td><td>0</td><td>0</td><td>10</td><td>0</td><td>6</td></tr>
+<tr><td>VX-06</td><td>26</td><td>10</td><td>0</td><td>0</td><td>10</td><td>0</td><td>6</td></tr>
+<tr><td>VX-08</td><td>26</td><td>10</td><td>0</td><td>0</td><td>10</td><td>0</td><td>6</td></tr>
+<tr><td>VX-05</td><td>23</td><td>10</td><td>0</td><td>0</td><td>10</td><td>0</td><td>3</td></tr>
+<tr><td>VX-01</td><td>20</td><td>10</td><td>0</td><td>0</td><td>4</td><td>0</td><td>6</td></tr>
+<tr><td>VX-04</td><td>13</td><td>10</td><td>0</td><td>0</td><td>0</td><td>0</td><td>3</td></tr></tbody></table></div>
+</article>
+
+<article class="match">
+  <div class="match-head"><div><h2>COL vs GHA</h2><div class="note">r32-col-gha · Round of 32 · GEHA Field at Arrowhead Stadium</div><div class="note">Actual: HT 1-0 · FT90 1-0 · Adv COL · regulation · C1H 3 · C90 5</div></div><div class="pill">Scored</div></div>
+  <div class="summary"><div class="tile"><b>Advances</b>COL (8-0)</div><div class="tile"><b>Decided</b>regulation (8-0)</div><div class="tile"><b>HT</b>0-0 (8-0)</div><div class="tile"><b>FT90</b>1-0 (6-2)</div><div class="tile"><b>Corners 1H</b>4</div><div class="tile"><b>Corners 90</b>9</div></div>
+  <div class="table-wrap"><table><thead><tr><th>Source</th><th>Pts</th><th>HT</th><th>FT90</th><th>Adv</th><th>Decided</th><th>C1H</th><th>C90</th></tr></thead><tbody><tr><td>VX-03</td><td>39</td><td>0-0</td><td>1-0</td><td>COL</td><td>regulation</td><td>3-5</td><td>7-9</td></tr>
+<tr><td>VX-02</td><td>37</td><td>0-0</td><td>1-0</td><td>COL</td><td>regulation</td><td>3-4</td><td>8-9</td></tr>
+<tr><td>VX-04</td><td>37</td><td>0-0</td><td>1-0</td><td>COL</td><td>regulation</td><td>3-5</td><td>8-10</td></tr>
+<tr><td>VX-07</td><td>37</td><td>0-0</td><td>1-0</td><td>COL</td><td>regulation</td><td>3-5</td><td>8-10</td></tr>
+<tr><td>VX-08</td><td>37</td><td>0-0</td><td>1-0</td><td>COL</td><td>regulation</td><td>3-5</td><td>8-10</td></tr>
+<tr><td>VX-06</td><td>34</td><td>0-0</td><td>1-0</td><td>COL</td><td>regulation</td><td>4-5</td><td>8-10</td></tr>
+<tr><td>VX-05</td><td>27</td><td>0-0</td><td>2-0</td><td>COL</td><td>regulation</td><td>3-5</td><td>8-10</td></tr>
+<tr><td>VX-01</td><td>23</td><td>0-0</td><td>2-0</td><td>COL</td><td>regulation</td><td>4</td><td>9</td></tr></tbody></table></div>
+  <h3>Point breakdown</h3><div class="table-wrap"><table><thead><tr><th>Source</th><th>Total</th><th>Adv</th><th>Dec</th><th>FT90</th><th>HT</th><th>C1H</th><th>C90</th></tr></thead><tbody><tr><td>VX-03</td><td>39</td><td>10</td><td>3</td><td>15</td><td>0</td><td>8</td><td>3</td></tr>
+<tr><td>VX-02</td><td>37</td><td>10</td><td>3</td><td>15</td><td>0</td><td>8</td><td>1</td></tr>
+<tr><td>VX-04</td><td>37</td><td>10</td><td>3</td><td>15</td><td>0</td><td>8</td><td>1</td></tr>
+<tr><td>VX-07</td><td>37</td><td>10</td><td>3</td><td>15</td><td>0</td><td>8</td><td>1</td></tr>
+<tr><td>VX-08</td><td>37</td><td>10</td><td>3</td><td>15</td><td>0</td><td>8</td><td>1</td></tr>
+<tr><td>VX-06</td><td>34</td><td>10</td><td>3</td><td>15</td><td>0</td><td>5</td><td>1</td></tr>
+<tr><td>VX-05</td><td>27</td><td>10</td><td>3</td><td>5</td><td>0</td><td>8</td><td>1</td></tr>
+<tr><td>VX-01</td><td>23</td><td>10</td><td>3</td><td>5</td><td>0</td><td>5</td><td>0</td></tr></tbody></table></div>
+</article>
+
+<article class="match">
+  <div class="match-head"><div><h2>CAN vs MAR</h2><div class="note">r16-can-mar · Round of 16 · NRG Stadium</div><div class="note">Actual: HT 0-0 · FT90 0-3 · Adv MAR · regulation · C1H 5 · C90 12</div></div><div class="pill">Scored</div></div>
+  <div class="summary"><div class="tile"><b>Advances</b>MAR (8-0)</div><div class="tile"><b>Decided</b>regulation (5-3)</div><div class="tile"><b>HT</b>0-0 (6-2)</div><div class="tile"><b>FT90</b>1-1 (3-5)</div><div class="tile"><b>Corners 1H</b>4</div><div class="tile"><b>Corners 90</b>10</div></div>
+  <div class="table-wrap"><table><thead><tr><th>Source</th><th>Pts</th><th>HT</th><th>FT90</th><th>Adv</th><th>Decided</th><th>C1H</th><th>C90</th></tr></thead><tbody><tr><td>VX-03</td><td>42</td><td>0-0</td><td>0-1</td><td>MAR</td><td>regulation</td><td>3-5</td><td>9-11</td></tr>
+<tr><td>VX-07</td><td>42</td><td>0-0</td><td>0-1</td><td>MAR</td><td>regulation</td><td>4-6</td><td>9-11</td></tr>
+<tr><td>VX-08</td><td>42</td><td>0-0</td><td>0-1</td><td>MAR</td><td>regulation</td><td>3-5</td><td>9-11</td></tr>
+<tr><td>VX-01</td><td>32</td><td>0-1</td><td>1-2</td><td>MAR</td><td>regulation</td><td>5</td><td>11</td></tr>
+<tr><td>VX-02</td><td>26</td><td>0-1</td><td>1-2</td><td>MAR</td><td>regulation</td><td>4</td><td>10</td></tr>
+<tr><td>VX-06</td><td>26</td><td>0-0</td><td>1-1</td><td>MAR</td><td>penalties</td><td>4</td><td>9</td></tr>
+<tr><td>VX-04</td><td>23</td><td>0-0</td><td>1-1</td><td>MAR</td><td>penalties</td><td>3</td><td>9</td></tr>
+<tr><td>VX-05</td><td>23</td><td>0-0</td><td>1-1</td><td>MAR</td><td>penalties</td><td>3</td><td>9</td></tr></tbody></table></div>
+  <h3>Point breakdown</h3><div class="table-wrap"><table><thead><tr><th>Source</th><th>Total</th><th>Adv</th><th>Dec</th><th>FT90</th><th>HT</th><th>C1H</th><th>C90</th></tr></thead><tbody><tr><td>VX-03</td><td>42</td><td>10</td><td>3</td><td>5</td><td>10</td><td>8</td><td>6</td></tr>
+<tr><td>VX-07</td><td>42</td><td>10</td><td>3</td><td>5</td><td>10</td><td>8</td><td>6</td></tr>
+<tr><td>VX-08</td><td>42</td><td>10</td><td>3</td><td>5</td><td>10</td><td>8</td><td>6</td></tr>
+<tr><td>VX-01</td><td>32</td><td>10</td><td>3</td><td>5</td><td>0</td><td>8</td><td>6</td></tr>
+<tr><td>VX-02</td><td>26</td><td>10</td><td>3</td><td>5</td><td>0</td><td>5</td><td>3</td></tr>
+<tr><td>VX-06</td><td>26</td><td>10</td><td>0</td><td>0</td><td>10</td><td>5</td><td>1</td></tr>
+<tr><td>VX-04</td><td>23</td><td>10</td><td>0</td><td>0</td><td>10</td><td>2</td><td>1</td></tr>
+<tr><td>VX-05</td><td>23</td><td>10</td><td>0</td><td>0</td><td>10</td><td>2</td><td>1</td></tr></tbody></table></div>
+</article>
+</section></main>
+
+  <footer>
+  <span>made by Yaro</span>
+  <a href="https://x.com/yarshakula?s=11&amp;t=HINPnfimFbO4gPEJHin1pQ" aria-label="Yaro on X" rel="me noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.6 3h3.1l-6.8 7.8L22 21h-6.4l-5-6.5L4.8 21H1.7l7.3-8.4L1.2 3h6.6l4.5 5.9L17.6 3Zm-1.1 16.2h1.7L6.8 4.7H5L16.5 19.2Z"/></svg></a>
+  <a href="https://t.me/kevinua" aria-label="Yaro on Telegram" rel="me noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.7 4.3 18.5 20c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.9.4l.3-4.7 8.6-7.8c.4-.3-.1-.5-.6-.2L7 14 2.4 12.6c-1-.3-1-1 .2-1.4L20.3 4c.9-.3 1.6.2 1.4.3Z"/></svg></a>
+</footer>
+
+</body>
+</html>
